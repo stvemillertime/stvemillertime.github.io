@@ -41,7 +41,7 @@ ul.works {
 }
 .work-date { color: var(--faint); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .work-org { font-family: var(--sans); font-weight: 600; font-size: .98rem; letter-spacing: -.005em; }
-.work-kind { font-family: var(--sans); font-size: .92rem; color: var(--muted); }
+.work-kind { font-family: var(--sans); font-size: .92rem; color: var(--muted); text-align: right; }
 .work-title { font-weight: 400; }
 .work-title a { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
 .work-title a:hover { text-decoration-color: var(--accent); }
