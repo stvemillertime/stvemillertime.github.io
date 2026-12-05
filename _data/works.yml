@@ -148,7 +148,6 @@
   subtitle: "Streaming Unexpected Network Byte Sequences with High Probability of Blue Screening or Otherwise Crashing Attacker Command-and-Control Nodes"
   kind: Talk
   date: 2019-04-09
-  when: "April 2019"
   venue: Kaspersky SAS 2019
   video: https://www.youtube.com/watch?v=Z1-4-amGdaM
   slides: 2019-sas-not-hacking-back-with-pcap-slides.pdf
