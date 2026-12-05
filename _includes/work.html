@@ -1,0 +1,22 @@
+{%- assign w = include.work -%}
+{%- if w.pdf -%}{%- capture pdf_href -%}{{ '/pdfs/' | append: w.pdf | relative_url }}{%- endcapture -%}{%- endif -%}
+{%- if w.slides -%}{%- capture slides_href -%}{{ '/pdfs/' | append: w.slides | relative_url }}{%- endcapture -%}{%- endif -%}
+{%- assign primary = w.url | default: w.video -%}
+{%- unless primary -%}{%- if w.pdf -%}{%- assign primary = pdf_href -%}{%- elsif w.slides -%}{%- assign primary = slides_href -%}{%- endif -%}{%- endunless -%}
+{%- if w.when -%}{%- if w.when.size == 4 -%}{%- assign day = w.when -%}{%- else -%}{%- assign day = w.date | date: "%Y-%m" -%}{%- endif -%}{%- else -%}{%- assign day = w.date | date: "%Y-%m-%d" -%}{%- endif -%}
+<li class="work">
+  <div class="work-date">{{ day }}</div>
+  <div class="work-org">{{ w.venue }}</div>
+  <div class="work-kind">{{ w.kind }}</div>
+  <div class="work-body">
+    <span class="work-title">{% if primary %}<a href="{{ primary }}">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</span>
+    <span class="work-meta">
+      {%- if w.subtitle %}<span>{{ w.subtitle }}</span>{% endif -%}
+      {%- if w.role %}<span>{{ w.role }}</span>{% elsif w.authors or w.coauthors %}<span>Contributor</span>{% endif -%}
+      {%- if w.video %}<span><a href="{{ w.video }}">Video</a></span>{% endif -%}
+      {%- if w.slides %}<span><a href="{{ slides_href }}">Slides</a></span>{% endif -%}
+      {%- if w.pdf %}<span><a href="{{ pdf_href }}">PDF</a></span>{% endif -%}
+      {%- for l in w.links %}<span><a href="{{ l.url }}">{{ l.label }}</a></span>{% endfor -%}
+    </span>
+  </div>
+</li>

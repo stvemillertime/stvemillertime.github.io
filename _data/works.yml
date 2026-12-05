@@ -1,0 +1,330 @@
+# Every item on the site lives in this one file. To add something, copy an
+# entry, change the fields, and commit. See README.md for the field list.
+#
+# Order in this file does not matter: the page is one timeline, newest first.
+# Each work should appear exactly once.
+
+
+- title: "The Origin Story of APT32 Macros: The StrikeSuit Gift That Keeps Giving"
+  date: 2022-04-27
+  venue: Stairwell
+  kind: Report
+  coauthors: [Silas Cutler]
+  url: https://web.archive.org/web/20220531202639/https://stairwell.com/news/threat-research-the-origin-story-of-apt32-macros-strikesuit-gift/
+  pdf: 2022-04-27-origin-story-of-apt32-macros.pdf
+  links:
+    - label: Markdown version
+      url: https://github.com/stvemillertime/stvemillertime.github.io/blob/main/strikesuit-gift/README.md
+
+- title: "Quick n' Dirty Detection Research: Building a Labeled Malware Corpus for YARA Testing"
+  date: 2022-02-28
+  venue: Stairwell
+  kind: Report
+  url: https://stairwell.com/resources/quick-n-dirty-detection-research-building-a-labeled-malware-corpus-for-yara-testing/
+  pdf: 2022-02-28-quick-n-dirty-detection-research.pdf
+
+- title: "Hunting with Weak Signals: Finding Malware with Mutated Strings and YARA Rules"
+  date: 2022-01-24
+  venue: Stairwell
+  kind: Report
+  url: https://stairwell.com/resources/hunting-with-weak-signals/
+  pdf: 2022-01-24-hunting-with-weak-signals.pdf
+  links:
+    - label: Cerebro (code)
+      url: https://github.com/stvemillertime/Cerebro
+
+- title: "What Is YARA and Why It Matters"
+  date: 2022-01-11
+  venue: Stairwell
+  kind: Report
+  url: https://stairwell.com/blog/what-is-yara-and-why-it-matters/
+  pdf: 2022-01-11-what-is-yara-and-why-it-matters.pdf
+
+- title: "Finding Beacons in the Dark: A Guide to Cyber Threat Intelligence"
+  date: 2021-11-16
+  venue: BlackBerry
+  kind: Book
+  role: Foreword
+  pdf: 2021-finding-beacons-in-the-dark.pdf
+  links:
+    - label: "Foreword excerpt: All Your Beacon Are Belong to Us (archived)"
+      url: http://web.archive.org/web/20211231030043/https://blogs.blackberry.com/en/2021/11/all-your-beacon-are-belong-to-us-new-blackberry-book-cracks-code-of-cobalt-strike-threat-actors
+
+- title: "This Is Not a Test: APT41 Initiates Global Intrusion Campaign Using Multiple Exploits"
+  date: 2020-03-25
+  venue: Mandiant
+  kind: Report
+  coauthors: [Christopher Glyer, Dan Perez, Sarah Jones]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/apt41-initiates-global-intrusion-campaign-using-multiple-exploits
+  pdf: 2020-03-25-this-is-not-a-test-apt41.pdf
+
+- title: "The Mandiant Approach to Operational Technology Security"
+  date: 2019-12-11
+  venue: Mandiant
+  kind: Report
+  coauthors: [Nathan Brubaker, Daniel Kapellmann Zafra, Neal Gay, Rob Caldwell]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/Mandiant-approach-to-operational-technology-security
+  pdf: 2019-12-11-mandiant-approach-to-ot-security.pdf
+
+- title: "Definitive Dossier of Devilish Debug Details – Part One: PDB Paths and Malware"
+  date: 2019-08-29
+  venue: Mandiant
+  kind: Report
+  url: https://cloud.google.com/blog/topics/threat-intelligence/definitive-dossier-of-devilish-debug-details-part-one-pdb-paths-malware
+  pdf: 2019-08-29-definitive-dossier-devilish-debug-details-part-one.pdf
+
+- title: "TRITON Actor TTP Profile, Custom Attack Tools, Detections, and ATT&CK Mapping"
+  date: 2019-04-10
+  venue: Mandiant
+  kind: Report
+  coauthors: [Nathan Brubaker, Daniel Kapellmann Zafra, Dan Caban]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/triton-actor-ttp-profile-custom-attack-tools-detections
+  pdf: 2019-04-10-triton-actor-ttp-profile.pdf
+
+- title: "Bypassing Network Restrictions Through RDP Tunneling"
+  date: 2019-01-24
+  venue: Mandiant
+  kind: Report
+  coauthors: [David Pany, Danielle Desfosses]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/bypassing-network-restrictions-through-rdp-tunneling
+  pdf: 2019-01-24-bypassing-network-restrictions-rdp-tunneling.pdf
+
+- title: "On the Hunt for FIN7: Pursuing an Enigmatic and Evasive Global Criminal Operation"
+  date: 2018-08-01
+  venue: Mandiant
+  kind: Report
+  coauthors: [Nick Carr, Kimberly Goody, Barry Vengerik]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/fin7-pursuing-an-enigmatic-and-evasive-global-criminal-operation
+  pdf: 2018-08-01-on-the-hunt-for-fin7.pdf
+
+- title: "Chinese Espionage Group TEMP.Periscope Targets Cambodia Ahead of July 2018 Elections and Reveals Broad Operations Globally"
+  date: 2018-07-10
+  venue: Mandiant
+  kind: Report
+  coauthors: [Scott Henderson, Dan Perez, Marcin Siedlarz, Ben Wilson, Ben Read]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/chinese-espionage-group-targets-cambodia-ahead-of-elections/
+  pdf: 2018-07-10-temp-periscope-targets-cambodia.pdf
+
+- title: "A Totally Tubular Treatise on TRITON and TriStation"
+  date: 2018-06-07
+  venue: Mandiant
+  kind: Report
+  coauthors: [Evan Reese]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/totally-tubular-treatise-triton-and-tristation
+  pdf: 2018-06-07-totally-tubular-treatise-triton-tristation.pdf
+
+- title: "Rise of Legitimate Services for Backdoor Command and Control"
+  date: 2018-01-07
+  venue: Anomali
+  kind: Report
+  coauthors: [Peyton Smith]
+  url: https://web.archive.org/web/20230122215855/https://anomali.cdn.rackfoundry.net/files/anomali-labs-reports/legit-services.pdf
+  pdf: 2018-01-07-rise-of-legitimate-services-for-backdoor-c2.pdf
+
+- title: "FIN7 Spear Phishing Campaign Targets Personnel Involved in SEC Filings"
+  date: 2017-03-07
+  venue: Mandiant
+  kind: Report
+  coauthors: [Jordan Nuce, Barry Vengerik]
+  pdf: 2017-03-07-fin7-spear-phishing-sec-filings.pdf
+
+- title: "99 IPs but a C2 Ain't One: An Active Intrusion Campaign Against Check Point Security Management Servers"
+  date: 2026-11-23
+  venue: GreyNoise
+  kind: Report
+  url: https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign
+  pdf: 2026-11-23-99-ips-but-a-c2-aint-one.pdf
+
+- title: "Shikata Ga Nai Encoder Still Going Strong"
+  date: 2019-10-21
+  venue: Mandiant
+  kind: Report
+  coauthors: [Evan Reese, Nick Carr]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/shikata-ga-nai-encoder-still-going-strong
+  pdf: 2019-10-21-shikata-ga-nai-encoder-still-going-strong.pdf
+
+
+- title: "Absolutely Positively NOT Hacking Back with Pcap"
+  subtitle: "Streaming Unexpected Network Byte Sequences with High Probability of Blue Screening or Otherwise Crashing Attacker Command-and-Control Nodes"
+  kind: Talk
+  date: 2019-04-09
+  when: "April 2019"
+  venue: Kaspersky SAS 2019
+  video: https://www.youtube.com/watch?v=Z1-4-amGdaM
+  slides: 2019-sas-not-hacking-back-with-pcap-slides.pdf
+
+- title: "Reversing the Reversing of the TriStation Protocol"
+  kind: Talk
+  date: 2018-09-13
+  when: "September 2018"
+  venue: SEC-T 0x0B
+  video: https://www.youtube.com/watch?v=U-BO7y1HU8k
+  slides: 2018-sec-t-reversing-the-tristation-protocol-slides.pdf
+
+
+- title: "Risky Biz Soap Box: Rolling Your Own Threat Intelligence"
+  date: 2022-01-14
+  venue: Risky Business
+  kind: Podcast
+  url: https://www.risky.biz/soapbox60a/
+
+- title: "Understanding the Past, Present, and Future of North Korean Cyber Operations"
+  date: 2021-12-02
+  venue: Harvard Belfer Center
+  kind: Panel
+  role: Panelist
+  url: https://www.belfercenter.org/event/understanding-past-present-and-future-north-korean-cyber-operations
+
+- title: "State of the Hack: Between Two Steves"
+  date: 2019-10-11
+  venue: Mandiant
+  kind: Podcast
+  video: https://www.youtube.com/watch?v=NNw3CKcEfzI
+
+- title: "Mahalo FIN7: Responding to the Criminal Operators' New Tools and Techniques"
+  date: 2019-10-10
+  venue: Mandiant
+  kind: Report
+  role: Contributor
+  authors: [Nick Carr, Josh Yoder, Kimberly Goody, Scott Runnels, Jeremy Kennelly, Jordan Nuce]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/mahalo-fin7-responding-to-new-tools-and-techniques
+  pdf: 2019-10-10-mahalo-fin7.pdf
+
+- title: "Definitive Dossier of Devilish Debug Details – Part Deux: A Didactic Deep Dive into Data Driven Deductions"
+  date: 2019-10-17
+  venue: Mandiant
+  kind: Report
+  role: Contributor
+  authors: [Matt Berninger]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/definitive-dossier-devilish-debug-details-part-deux-didactic-deep-dive-data-driven-deductions
+  pdf: 2019-10-17-definitive-dossier-devilish-debug-details-part-deux.pdf
+
+- title: "Operation Clandestine Wolf – Adobe Flash Zero-Day in APT3 Phishing Campaign"
+  date: 2015-06-23
+  venue: Mandiant
+  kind: Report
+  role: Contributor
+  authors: [Erica Eng, Dan Caselden]
+  url: https://cloud.google.com/blog/topics/threat-intelligence/operation-clandestine-wolf-adobe-flash-zero-day
+  pdf: 2015-06-23-operation-clandestine-wolf.pdf
+
+- title: "Clandestine Fox, Part Deux"
+  date: 2014-06-10
+  venue: Mandiant
+  kind: Report
+  role: Contributor
+  authors: [Mike Scott]
+  pdf: 2014-06-10-clandestine-fox-part-deux.pdf
+
+- title: "“Operation Clandestine Fox” Now Attacking Windows XP Using Recently Discovered IE Vulnerability"
+  date: 2014-05-01
+  venue: Mandiant
+  kind: Report
+  role: Contributor
+  authors: [Xiaobo Chen, Dan Caselden]
+  pdf: 2014-05-01-operation-clandestine-fox-windows-xp.pdf
+
+- title: "New Zero-Day Exploit Targeting Internet Explorer Versions 9 Through 11 Identified in Targeted Attacks"
+  date: 2014-04-26
+  venue: Mandiant
+  kind: Report
+  role: Contributor
+  authors: [Xiaobo Chen, Mike Scott, Dan Caselden]
+  pdf: 2014-04-26-new-ie-zero-day-clandestine-fox.pdf
+
+- title: "GTIG AI Threat Tracker: From Prompting to Autonomy – The Evolution of Adversarial AI"
+  date: 2026-09-08
+  venue: Google
+  kind: Report
+  role: Contributor
+  url: https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai
+  pdf: 2026-09-08-gtig-ai-threat-tracker-from-prompting-to-autonomy.pdf
+
+- title: "GTIG AI Threat Tracker: Adversaries Leverage AI for Vulnerability Exploitation, Augmented Operations, and Initial Access"
+  date: 2026-05-11
+  venue: Google
+  kind: Report
+  role: Contributor
+  url: https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access
+  pdf: 2026-05-11-gtig-ai-threat-tracker-vulnerability-exploitation-initial-access.pdf
+
+- title: "GTIG AI Threat Tracker: Distillation, Experimentation, and (Continued) Integration of AI for Adversarial Use"
+  date: 2026-02-12
+  venue: Google
+  kind: Report
+  role: Contributor
+  url: https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use
+  pdf: 2026-02-12-gtig-ai-threat-tracker-distillation-experimentation-integration.pdf
+
+- title: "GTIG AI Threat Tracker: Advances in Threat Actor Usage of AI Tools"
+  date: 2025-11-05
+  venue: Google
+  kind: Report
+  role: Contributor
+  url: https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools
+  pdf: 2025-11-05-gtig-ai-threat-tracker-advances-in-threat-actor-usage-of-ai-tools.pdf
+
+- title: "Highly Evasive Attacker Leverages SolarWinds Supply Chain to Compromise Multiple Global Victims With SUNBURST Backdoor"
+  date: 2020-12-13
+  venue: Mandiant
+  kind: Report
+  role: Contributor
+  url: https://cloud.google.com/blog/topics/threat-intelligence/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor
+  pdf: 2020-12-13-sunburst-solarwinds-supply-chain.pdf
+
+- title: "TRITON: THE BOOK"
+  date: 2019-03-19
+  venue: Amazon KDP
+  kind: Book
+  url: https://www.amazon.com/dp/B07PW4JZYH
+
+- title: "Targeted Social Mobilization in a Global Manhunt"
+  date: 2013-09-30
+  venue: PLOS ONE
+  kind: Paper
+  coauthors: [Alex Rutherford, Manuel Cebrian, Iyad Rahwan, Sohan Dsouza, James McInerney, Victor Naroditskiy, Matteo Venanzi, Nicholas R. Jennings, J. R. deLara, Eero Wahlstedt]
+  url: https://doi.org/10.1371/journal.pone.0074628
+  pdf: 2013-09-30-targeted-social-mobilization-in-a-global-manhunt.pdf
+
+- title: "S4x19 Debate: Are OT Specific Tools & Talent Required to Detect Attacks on ICS?"
+  subtitle: "The \"Miller's Crossing\" debate with Ben Miller, moderated by Dale Peterson"
+  date: 2019-01-15
+  when: "January 2019"
+  venue: S4x19
+  kind: Debate
+  video: https://www.youtube.com/watch?v=rU3XrP9D7wg
+
+- title: "Risky Business #359: Whisper? More Like Shout!"
+  subtitle: "Featured guest"
+  date: 2015-03-26
+  venue: Risky Business
+  kind: Podcast
+  url: https://risky.biz/RB359/
+
+- title: "SEC-T 0x0B: Säkerhetspodcasten Interview with Steve Miller"
+  date: 2018-09-14
+  when: "September 2018"
+  venue: Säkerhetspodcasten
+  kind: Podcast
+  video: https://www.youtube.com/watch?v=qbjurxMnvfA
+
+- title: "Once More unto the Data Breach"
+  date: 2015-09-18
+  when: "September 2015"
+  venue: ROOTCON 9
+  kind: Talk
+  url: https://www.rootcon.org/html/archives/rc9/#oncemoreuntodatabreach
+
+- title: "Case Study Presentation at the National Summit on Cybercrime"
+  date: 2015-05-18
+  when: "May 2015"
+  venue: Philippine National Police
+  kind: Talk
+
+- title: "Middle-out Network Analysis: Finding Evil with a Low Signal-to-Noise Ratio"
+  date: 2017-03-17
+  when: "2017"
+  venue: BSides Canberra 2017
+  kind: Talk
+  coauthors: [Geoff Carstairs]
+  url: https://www.bsidesau.com.au/2017/speakers.html#stevegeoff

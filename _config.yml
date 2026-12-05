@@ -1,0 +1,11 @@
+title: Steve Miller
+tagline: Publications, talks, and other public work
+description: Security researcher working at the nexus of incident response, detection engineering, and threat intelligence.
+profiles:
+  - label: GitHub
+    url: https://github.com/stvemillertime
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/stvemillertime/
+  - label: Twitter
+    url: https://x.com/stvemillertime
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor, archive, strikesuit-gift]
