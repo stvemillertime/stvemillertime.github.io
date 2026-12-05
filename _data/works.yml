@@ -319,6 +319,7 @@
   when: "May 2015"
   venue: Philippine National Police
   kind: Talk
+  video: https://www.youtube.com/watch?v=uNrweP2-A-U
 
 - title: "Middle-out Network Analysis: Finding Evil with a Low Signal-to-Noise Ratio"
   date: 2017-03-17
